@@ -1512,9 +1512,9 @@
             <button class="btn-today" onclick="resetPresetBaseDate()">回到最新</button>
             <span class="toolbar-hint" id="presetBaseHint">展示该日数据快照（含当时的前瞻预测）</span>
         </div>
-        <div class="preset-cards" id="presetSummary"></div>
+        <div class="preset-cards" id="presetSummary" style="display:none;"></div>
 
-        <div class="grid-2 section-anchor" id="presetChartsSection">
+        <div class="grid-2 section-anchor" id="presetChartsSection" style="display:none;">
             <div class="card">
                 <div class="card-title"><span>① 利率走廊</span><span class="badge">LPR5Y · 定存5Y · 中值 · 6MMA</span></div>
                 <div class="chart-box" id="presetChartCorridor"></div>
@@ -1527,8 +1527,8 @@
             </div>
         </div>
 
-        <div class="grid-2">
-            <div class="card">
+        <div class="grid-2 section-anchor" id="presetMNSection" style="grid-template-columns: 1fr;">
+            <div class="card" style="display:none;">
                 <div class="card-title"><span>③ 基础回报水平</span><span class="badge">250MA · 750MA · MIN</span></div>
                 <div class="chart-box" id="presetChartMALevel"></div>
                 <div class="footnote">利率单位：% ｜ 取两者较小值</div>
@@ -1540,8 +1540,8 @@
             </div>
         </div>
 
-        <div class="grid-2 section-anchor" id="presetTablesSection">
-            <div class="card input-table-compact">
+        <div class="grid-2 section-anchor" id="presetTablesSection" style="grid-template-columns: 1fr;">
+            <div class="card input-table-compact" style="display:none;">
                 <div class="card-title"><span>📋 输入数据源（LPR / 定存 调整历史 + 衍生走廊）</span><span class="badge">行政利率 · 仅调整日变动</span></div>
                 <div class="table-wrap scrollable-y" style="max-height:300px;"><table id="presetInputTable"></table></div>
             </div>
@@ -1552,12 +1552,12 @@
             </div>
         </div>
 
-        <div class="card section-anchor" id="presetRulesSection">
+        <div class="card section-anchor" id="presetRulesSection" style="display:none;">
             <div class="card-title"><span>📋 M → N 分段调节对照</span><span class="badge">当前 M 落入区间高亮</span></div>
             <div class="table-wrap"><table id="presetMNTable"></table></div>
         </div>
 
-        <div class="preset-forecast-area section-anchor" id="presetBacktestSection">
+        <div class="preset-forecast-area section-anchor" id="presetBacktestSection" style="display:none;">
             <div class="area-title">🟢 公式值 vs 监管公布值（回溯）</div>
             <div class="card">
                 <div class="table-wrap scrollable-y" style="max-height:360px;"><table id="presetBacktestTable"></table></div>
@@ -3922,8 +3922,7 @@
             ],
             discount: [['discountControlsSection', '参数与规则'], ['discountSummaryView', '曲线对比'], ['discountTableSection', '汇总数据表']],
             preset: [
-                ['presetChartsSection', '核心图表'], ['presetTablesSection', '数据与预测'],
-                ['presetRulesSection', '调节规则'], ['presetBacktestSection', '监管回溯']
+                ['presetMNSection', 'M vs N'], ['presetTablesSection', '季度预测']
             ],
             bonds: [
                 ['bondSummaryCards', '发行总览'], ['bondYearSection', '年度汇总'],
