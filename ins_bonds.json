@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-08",
  "source": "中国货币网(chinamoney) 债券信息综合查询",
  "count": 180,
  "bonds": [
@@ -2439,7 +2439,7 @@
    "ratingStr": "AAA/AAA",
    "exerciseFlag": "否",
    "callDate": "2026-12-07",
-   "status": "存续",
+   "status": "已赎回",
    "source": "Excel(用户维护)"
   },
   {
@@ -2463,7 +2463,7 @@
    "ratingStr": "AAA/AAA",
    "exerciseFlag": "否",
    "callDate": "2026-12-06",
-   "status": "存续",
+   "status": "已赎回",
    "source": "Excel(用户维护)"
   },
   {
@@ -3878,7 +3878,7 @@
    "ratingStr": "BBB+/A-",
    "exerciseFlag": "是",
    "callDate": "2021-12-01",
-   "status": "存续"
+   "status": "已到期"
   },
   {
    "bondDefinedCode": "1000084141",
