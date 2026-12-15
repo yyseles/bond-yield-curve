@@ -1,20 +1,22 @@
 {
- "runAt": "2026-12-08 08:12:21",
+ "runAt": "2026-12-15 16:08:02",
  "mode": "incremental",
- "pagesFetched": 8,
- "itemsTotal": 80,
+ "pagesFetched": 7,
+ "itemsTotal": 70,
  "insFound": 2,
- "newBonds": [],
+ "newBonds": [
+  "26国联人寿资本补充债01"
+ ],
  "blocked": false,
  "errors": [],
- "fxItems": 40,
+ "fxItems": 30,
  "fxIns": 1,
  "fxInsTitles": [
-  "2026-12-01 民生人寿保险股份有限公司2026年资本补充债券（第二期）发行情况公告"
+  "2026-12-09 国联人寿保险股份有限公司2026年资本补充债券发行情况公告"
  ],
  "ltItems": 40,
  "ltIns": 1,
  "ltInsTitles": [
-  "2026-12-02 民生人寿保险股份有限公司2026年资本补充债券（第二期）流通要素公告"
+  "2026-12-10 国联人寿保险股份有限公司2026年资本补充债券流通要素公告"
  ]
 }
