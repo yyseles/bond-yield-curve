@@ -1,8 +1,32 @@
 {
- "generatedAt": "2026-12-15 16:08:27",
+ "generatedAt": "2026-12-22",
  "source": "中国货币网(chinamoney) 债券信息综合查询",
  "count": 181,
  "bonds": [
+  {
+   "bondDefinedCode": "shc_272680013",
+   "issuer": "国联人寿保险股份有限公司",
+   "bondShort": "26国联人寿资本补充债01",
+   "bondFull": "国联人寿保险股份有限公司2026年资本补充债券",
+   "bondCode": "272680013",
+   "bondType": "资本补充债",
+   "industry": "寿险",
+   "issueDate": "2026-12-08",
+   "valueDate": "2026-12-10",
+   "mrtyDate": "2036-12-10",
+   "bondPeriod": "5+5年",
+   "planAmnt": 22.0,
+   "issueAmnt": 22.0,
+   "couponRate": 2.2,
+   "couponType": "附息式固定利率",
+   "couponFrqncy": "年",
+   "debtRating": "AAA",
+   "ratingStr": "AA/AAA",
+   "exerciseFlag": "是",
+   "callDate": "2031-12-10",
+   "status": "存续",
+   "source": "上清所发行公告"
+  },
   {
    "bondDefinedCode": "shc_272680012",
    "issuer": "民生人寿保险股份有限公司",
@@ -4293,30 +4317,6 @@
    "exerciseFlag": "是",
    "callDate": "2020-07-28",
    "status": "已赎回"
-  },
-  {
-   "bondDefinedCode": "shc_272680013",
-   "issuer": "国联人寿保险股份有限公司",
-   "bondShort": "26国联人寿资本补充债01",
-   "bondFull": "国联人寿保险股份有限公司2026年资本补充债券",
-   "bondCode": "272680013",
-   "bondType": "资本补充债",
-   "industry": "寿险",
-   "issueDate": "2026-12-08",
-   "valueDate": "2026-12-10",
-   "mrtyDate": "2036-12-10",
-   "bondPeriod": "5+5年",
-   "planAmnt": 22.0,
-   "issueAmnt": 22.0,
-   "couponRate": 2.2,
-   "couponType": "附息式固定利率",
-   "couponFrqncy": "年",
-   "debtRating": "AAA",
-   "ratingStr": "AA/AAA",
-   "exerciseFlag": "是",
-   "callDate": "2031-12-10",
-   "status": "存续",
-   "source": "上清所发行公告"
   }
  ]
 }
