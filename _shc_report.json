@@ -1,20 +1,20 @@
 {
- "runAt": "2026-12-22 04:00:00",
+ "runAt": "2026-12-29 05:16:16",
  "mode": "incremental",
- "pagesFetched": 8,
- "itemsTotal": 80,
- "insFound": 2,
- "newBonds": [],
+ "pagesFetched": 6,
+ "itemsTotal": 60,
+ "insFound": 1,
+ "newBonds": [
+  "：26招商仁和"
+ ],
  "blocked": false,
  "errors": [],
- "fxItems": 40,
+ "fxItems": 30,
  "fxIns": 1,
  "fxInsTitles": [
-  "2026-12-09 国联人寿保险股份有限公司2026年资本补充债券发行情况公告"
+  "2026-12-28 招商局仁和人寿保险股份有限公司2026年资本补充债券发行情况公告"
  ],
- "ltItems": 40,
- "ltIns": 1,
- "ltInsTitles": [
-  "2026-12-10 国联人寿保险股份有限公司2026年资本补充债券流通要素公告"
- ]
+ "ltItems": 30,
+ "ltIns": 0,
+ "ltInsTitles": []
 }

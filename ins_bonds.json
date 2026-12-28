@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-22",
+ "generatedAt": "2026-12-29 05:16:34",
  "source": "中国货币网(chinamoney) 债券信息综合查询",
- "count": 181,
+ "count": 182,
  "bonds": [
   {
    "bondDefinedCode": "shc_272680013",
@@ -4317,6 +4317,30 @@
    "exerciseFlag": "是",
    "callDate": "2020-07-28",
    "status": "已赎回"
+  },
+  {
+   "bondDefinedCode": "shc_272680014",
+   "issuer": "招商局仁和人寿保险股份有限公司",
+   "bondShort": "：26招商仁和",
+   "bondFull": "招商局仁和人寿保险股份有限公司2026年资本补充债券",
+   "bondCode": "272680014",
+   "bondType": "资本补充债",
+   "industry": "寿险",
+   "issueDate": "2026-12-25",
+   "valueDate": "2026-12-29",
+   "mrtyDate": "2036-12-29",
+   "bondPeriod": "5+5年",
+   "planAmnt": 11.0,
+   "issueAmnt": 11.0,
+   "couponRate": 2.25,
+   "couponType": "附息式固定利率",
+   "couponFrqncy": "年",
+   "debtRating": "AAA",
+   "ratingStr": "AA+/AAA",
+   "exerciseFlag": "是",
+   "callDate": "2031-12-29",
+   "status": "存续",
+   "source": "上清所发行公告"
   }
  ]
 }
